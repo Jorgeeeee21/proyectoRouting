@@ -1,0 +1,11 @@
+<section class="summary">
+  <h2>Resumen de factura</h2>
+  <div class="totals">
+    <p><span>Precio unitario:</span> {{ a | currency:'USD':'symbol':'1.2-2' }}</p>
+    <p><span>Cantidad:</span> {{ b }}</p>
+  </div>
+  <p class="result">
+    <span>Total a pagar:</span>
+    {{ total | currency:'USD':'symbol':'1.2-2' }}
+  </p>
+</section>

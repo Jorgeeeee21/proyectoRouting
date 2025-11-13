@@ -1,0 +1,13 @@
+<section class="dashboard">
+  <h2>Oferta de cursos destacados</h2>
+  <p class="subtitle">Actualizamos nuestros contenidos cada mes para que sigas aprendiendo.</p>
+
+  <div class="cards">
+    <article class="card" *ngFor="let curso of cursos">
+      <h3>{{ curso.nombre }}</h3>
+      <p><strong>Nivel:</strong> {{ curso.nivel }}</p>
+      <p><strong>Duración:</strong> {{ curso.duracion }}</p>
+      <button type="button">Quiero más información</button>
+    </article>
+  </div>
+</section>

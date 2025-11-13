@@ -1,0 +1,43 @@
+:host {
+  display: block;
+  padding: 2rem;
+  background: #f3e5f5;
+}
+
+.summary {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(123, 31, 162, 0.2);
+}
+
+.summary h2 {
+  margin-bottom: 1.5rem;
+  color: #6a1b9a;
+  text-align: center;
+}
+
+.totals {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.totals span {
+  font-weight: 600;
+  color: #4a148c;
+}
+
+.result {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  color: #311b92;
+}
+
+.result span {
+  display: block;
+  margin-bottom: 0.25rem;
+}
